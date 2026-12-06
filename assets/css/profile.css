@@ -69,6 +69,11 @@ h1, h2, h3 { color: var(--ink); line-height: 1.15; }
 .profile-notes { display: grid; gap: 17px; padding: 21px clamp(26px,4vw,44px); }
 .research-summary h2, .field { margin: 0 0 5px; color: var(--accent); font-weight: 700; font-size: .75rem; letter-spacing: .07em; text-transform: uppercase; }
 .research-summary p { max-width: 78ch; font-size: .98rem; line-height: 1.55; }
+.research-questions { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 26px; margin-top: 16px; }
+.research-questions h3, .opportunities h3 { font-size: 1rem; font-weight: 680; margin-bottom: 6px; }
+.opportunities > h3 { margin-top: 12px; }
+.opportunities > p { max-width: 78ch; font-size: .96rem; }
+.opportunities > p a { color: var(--accent); overflow-wrap: anywhere; }
 .current-company { border-top: 1px solid var(--line); gap: 12px; padding-top: 14px; }
 .current-company > div { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
 .current-company img { width: 30px; height: 30px; object-fit: contain; }
@@ -124,7 +129,8 @@ h2 { font-size: clamp(1.65rem,2.7vw,2.2rem); font-weight: 675; letter-spacing: -
   .current-company { border-left: 0; border-top: 1px solid var(--line); padding: 13px 0 0; }
   .current-company img { width: 30px; height: 30px; }
   .current-company a { font-size: .92rem; }
-  .research-summary p, .company-role { font-size: .9rem; }
+  .research-questions { grid-template-columns: 1fr; gap: 14px; }
+  .research-summary p, .opportunities > p, .company-role { font-size: .9rem; }
   .section-head { align-items: baseline; flex-wrap: wrap; gap: 6px; }
   .paper-box { grid-template-columns: 74px minmax(0,1fr); align-items: start; gap: 13px; padding: 17px 0; }
   .paper-figure { height: 68px; padding: 4px; }
