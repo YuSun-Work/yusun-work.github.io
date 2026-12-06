@@ -2,35 +2,33 @@
 layout: profile
 permalink: /
 title: "Yu Sun"
-excerpt: "Yu Sun, Co-founder & CTO of RealityLoop. Research on medical foundation models, clinical reasoning, and AI for biomedical discovery."
+excerpt: "Yu Sun is a Ph.D. student in Computer Science jointly trained by The Chinese University of Hong Kong, Shenzhen and Shenzhen Loop Area Institute, and Co-founder & CTO of RealityLoop. His research focuses on AI for Science and scientific agents for discovery."
 redirect_from:
   - /about/
   - /about.html
 ---
 
 <section id="about-me" class="hero" aria-labelledby="profile-name">
-  <div class="intro">
-    <p class="field"><span aria-hidden="true"></span> Medical AI &amp; scientific discovery</p>
-    <h1 id="profile-name">Yu <em>Sun</em></h1>
-    <p class="lead">I study medical foundation models, large language models, and intelligent agents for clinical reasoning and biomedical discovery.</p>
-    <p class="affiliation">I’m <a href="#realityloop"><strong>Co-founder &amp; CTO of RealityLoop</strong></a>, an Algorithm Engineering Intern at <strong>Alibaba DAMO Academy</strong>, and an incoming Ph.D. student in Computer Science at <strong>The Chinese University of Hong Kong, Shenzhen</strong>.</p>
-    <div class="profile-links">
-      <a class="email" href="mailto:{{ site.author.email }}"><span aria-hidden="true">✉</span> Email me</a>
-      <a href="{{ site.author.googlescholar }}">Google Scholar <span aria-hidden="true">↗</span></a>
-      <a href="https://github.com/{{ site.author.github }}">GitHub <span aria-hidden="true">↗</span></a>
+  <div class="hero-cover">
+    <div class="portrait"><img src="{{ '/images/yu-sun-portrait.jpg' | relative_url }}" alt="Yu Sun" width="612" height="920" fetchpriority="high"><span class="location">{{ site.author.location }}</span></div>
+    <div class="intro">
+      <h1 id="profile-name">Yu Sun</h1>
+      <p class="doctoral-role">Ph.D. student in Computer Science</p>
+      <p class="affiliation">Jointly trained by <strong>The Chinese University of Hong Kong, Shenzhen</strong> and <strong>Shenzhen Loop Area Institute</strong>.</p>
+      <div class="profile-links">
+        <a class="email" href="mailto:{{ site.author.email }}">Email me</a>
+        <a href="{{ site.author.googlescholar }}">Google Scholar <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/{{ site.author.github }}">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </div>
-  <figure class="portrait">
-    <div class="portrait-mat"><img src="{{ '/images/yu-sun-portrait.jpg' | relative_url }}" alt="Yu Sun" width="612" height="920" fetchpriority="high"></div>
-    <figcaption><span class="pin" aria-hidden="true"></span>{{ site.author.location }}</figcaption>
-  </figure>
-</section>
-
-<section id="experience" class="chapter" aria-labelledby="visits-heading">
-  <span id="-internships"></span>
-  <h2 id="visits-heading">Experience</h2>
-  <p class="experience-intro">Internships, academic visits, and entrepreneurship.</p>
-  {% include experience.html %}
+  <div class="profile-notes">
+    <div class="research-summary"><h2>Research interests</h2><p>My research focuses on <strong>AI for Science</strong> and the design of agents for scientific discovery. I’m interested in how these agents can weigh experimental evidence, distinguish between competing hypotheses, and help scientists decide what to test next.</p></div>
+    <div class="current-company">
+      <img src="{{ '/images/institutions/realityloop.png' | relative_url }}" alt="" width="40" height="40">
+      <div><a href="#realityloop">RealityLoop <span aria-hidden="true">↘</span></a><p>Co-founder &amp; CTO</p></div>
+    </div>
+  </div>
 </section>
 
 <section id="publications" class="chapter" aria-labelledby="pub-heading">
@@ -50,6 +48,12 @@ redirect_from:
     </div>
   </article>
   {% endfor %}
+</section>
+
+<section id="experience" class="chapter" aria-labelledby="visits-heading">
+  <span id="-internships"></span>
+  <h2 id="visits-heading">Experience</h2>
+  {% include experience.html %}
 </section>
 
 <section id="realityloop" class="project" aria-labelledby="company-heading">
@@ -72,11 +76,11 @@ redirect_from:
 </section>
 
 <section id="record" class="chapter" aria-labelledby="record-heading">
-  <h2 id="record-heading">Academic <em>record</em></h2>
+  <h2 id="record-heading">Academic record</h2>
   <div class="record-grid">
     <div>
       <h3 id="-educations">Education</h3>
-      <dl class="education"><dt>Sep 2026 – Jun 2030</dt><dd>Ph.D. in Computer Science <small>The Chinese University of Hong Kong, Shenzhen</small></dd>
+      <dl class="education"><dt>Sep 2026 – Present</dt><dd>Ph.D. student in Computer Science <small>Joint doctoral training at The Chinese University of Hong Kong, Shenzhen and Shenzhen Loop Area Institute. Expected graduation in June 2030.</small></dd>
       <dt>Sep 2021 – Jun 2025</dt><dd>B.S. in Computer Science <small>Lanzhou University</small></dd></dl>
       <h3 id="-academic-services">Academic service</h3>
       <dl class="brief-list"><dt>2026</dt><dd>ICLR</dd><dt>2025</dt><dd>NeurIPS</dd></dl>

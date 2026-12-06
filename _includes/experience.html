@@ -1,3 +1,4 @@
+<div class="experience-card">
 <table class="experience-table" role="table" aria-label="Professional experience, internships and academic visits, most recent start first">
   <thead role="rowgroup">
     <tr role="row">
@@ -10,7 +11,7 @@
     {% for entry in site.data.experience %}
     <tr role="row">
       <td class="experience-period" role="cell">
-        <span>{{ entry.from }}</span>{% if entry.to %}<span class="experience-until"> – {{ entry.to }}</span>{% endif %}
+        <span class="experience-start">{{ entry.from }}</span>{% if entry.to %}<span class="experience-until"> – {{ entry.to }}</span>{% endif %}
       </td>
       <th class="experience-institution" scope="row" role="rowheader">
         <div class="experience-affiliation">
@@ -35,3 +36,4 @@
     {% endfor %}
   </tbody>
 </table>
+</div>

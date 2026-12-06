@@ -1,8 +1,8 @@
 main:
-  - title: "Experience"
-    url: "/#experience"
   - title: "Publications"
     url: "/#publications"
+  - title: "Experience"
+    url: "/#experience"
   - title: "News"
     url: "/#news"
   - title: "Academics"
