@@ -8,8 +8,9 @@
   <meta name="theme-color" content="#f6f8fb">
   <link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}">
   <link rel="preload" href="{{ '/assets/fonts/profile/dm-sans.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/experience.css' | relative_url }}">
+  {% assign style_version = site.time | date: "%s" %}
+  <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}?v={{ style_version }}">
+  <link rel="stylesheet" href="{{ '/assets/css/experience.css' | relative_url }}?v={{ style_version }}">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -24,6 +25,6 @@
     </div>
   </header>
   <main id="main" class="frame">{{ content }}</main>
-  <footer class="frame endnote"><span>Yu Sun</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+  <footer class="frame endnote"><span>Yu Sun <small>· {{ site.author.location }}</small></span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
 </body>
 </html>
