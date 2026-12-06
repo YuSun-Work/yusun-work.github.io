@@ -82,9 +82,10 @@ h1, h2, h3 { color: var(--ink); line-height: 1.15; }
 .research-summary h2, .field { margin: 0 0 5px; color: var(--accent); font-weight: 700; font-size: .75rem; letter-spacing: .07em; text-transform: uppercase; }
 .research-summary p { max-width: 78ch; font-size: .98rem; line-height: 1.55; }
 .research-questions { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 26px; margin-top: 16px; }
-.research-questions h3, .opportunities h3 { font-size: 1rem; font-weight: 680; margin-bottom: 6px; }
-.opportunities > h3 { margin-top: 12px; }
-.opportunities > p { max-width: 78ch; font-size: .96rem; }
+.research-questions h3 { font-size: 1rem; font-weight: 680; margin-bottom: 6px; }
+.research-summary .collaboration-note { margin-top: 16px; }
+.collaboration-note a, .application-note a { color: var(--accent); }
+.opportunities > p { margin-top: 7px; max-width: 78ch; font-size: .96rem; }
 .opportunities > p a { color: var(--accent); overflow-wrap: anywhere; }
 .current-company { border-top: 1px solid var(--line); gap: 12px; padding-top: 14px; }
 .current-company > div { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
@@ -108,6 +109,12 @@ h2 { font-size: clamp(1.65rem,2.7vw,2.2rem); font-weight: 675; letter-spacing: -
 .project h2 { margin: 5px 0 8px; }
 .legacy-anchor { position: absolute; top: 0; }
 .project .text-link { display: inline-block; margin-top: 10px; }
+.company-openings { grid-column: 1 / -1; padding-top: 21px; border-top: 1px solid #c8d5e6; }
+.company-openings h3 { font-size: 1.25rem; margin-bottom: 6px; }
+.internship-tracks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin: 16px 0; }
+.internship-tracks h4 { color: var(--ink); margin: 0 0 5px; font-size: 1rem; line-height: 1.35; }
+.internship-tracks p, .company-openings > p { font-size: .94rem; }
+.application-note a { overflow-wrap: anywhere; }
 .news-list { list-style: none; margin: 0; padding: 0; }
 .news-list li { display: grid; grid-template-columns: 85px minmax(0,1fr); gap: 24px; border-top: 1px solid var(--line); padding: 15px 0; }
 .news-list strong { font-weight: 650; }
@@ -150,7 +157,7 @@ h2 { font-size: clamp(1.65rem,2.7vw,2.2rem); font-weight: 675; letter-spacing: -
   .current-company { border-left: 0; border-top: 1px solid var(--line); padding: 13px 0 0; }
   .current-company img { width: 30px; height: 30px; }
   .current-company a { font-size: .92rem; }
-  .research-questions { grid-template-columns: 1fr; gap: 14px; }
+  .research-questions, .internship-tracks { grid-template-columns: 1fr; gap: 14px; }
   .research-summary p, .opportunities > p, .company-role { font-size: .9rem; }
   .section-head { align-items: baseline; flex-wrap: wrap; gap: 6px; }
   .paper-box { grid-template-columns: 74px minmax(0,1fr); align-items: start; gap: 13px; padding: 17px 0; }
