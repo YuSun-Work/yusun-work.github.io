@@ -24,7 +24,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Yu Sun"
-  avatar           : "images/yu-sun-profile.jpg"
+  avatar           : "images/yu-sun-portrait.jpg"
   bio              : "Ph.D. student in Computer Science, jointly trained by CUHK-Shenzhen and Shenzhen Loop Area Institute. Co-founder & CTO of RealityLoop."
   location         : "Shenzhen, China"
   employer         :

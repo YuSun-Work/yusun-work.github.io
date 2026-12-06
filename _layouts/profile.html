@@ -16,15 +16,18 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="mast">
     <div class="frame mast-inner">
-      <a class="signature" href="{{ '/#about-me' | relative_url }}" aria-label="Yu Sun, profile"><span class="identity-mark" aria-hidden="true"></span>Yu Sun</a>
+      <a class="signature" href="{% if page.url == '/' %}#about-me{% else %}{{ '/#about-me' | relative_url }}{% endif %}" aria-label="Yu Sun, profile"><span class="identity-mark" aria-hidden="true"></span>Yu Sun</a>
       <nav aria-label="Primary navigation">
         {% for item in site.data.navigation.main %}
-        <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+        {% assign href = item.url | relative_url %}
+        {% if page.url == '/' and item.url contains '/#' %}{% assign href = item.url | remove_first: '/' %}{% endif %}
+        <a href="{{ href }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
         {% endfor %}
       </nav>
     </div>
   </header>
   <main id="main" class="frame">{{ content }}</main>
   <footer class="frame endnote"><span>Yu Sun <small>· {{ site.author.location }}</small></span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+  <script src="{{ '/assets/js/profile-nav.js' | relative_url }}?v={{ style_version }}" defer></script>
 </body>
 </html>

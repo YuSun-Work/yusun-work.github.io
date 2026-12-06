@@ -5,6 +5,8 @@
   font-display: swap;
 }
 :root {
+  --mast-height: 5.5rem;
+  scroll-padding-top: calc(var(--mast-height) + 8px);
   --canvas: #f6f8fb;
   --surface: #fff;
   --ink: #18283d;
@@ -24,10 +26,9 @@ a:hover { color: var(--accent); }
 a:focus-visible { outline: 3px solid #779aef; outline-offset: 4px; }
 ::selection { background: #c7d9ff; color: #132843; }
 .frame { width: min(calc(100% - 64px), 980px); margin-inline: auto; }
-[id] { scroll-margin-top: 22px; }
-.skip-link { position: absolute; top: -5rem; left: 15px; padding: 10px; background: white; z-index: 5; }
+.skip-link { position: absolute; top: -5rem; left: 15px; padding: 10px; background: white; z-index: 20; }
 .skip-link:focus { top: 10px; }
-.mast { background: var(--surface); border-bottom: 1px solid var(--line); }
+.mast { position: sticky; top: 0; z-index: 10; background: var(--surface); border-bottom: 1px solid var(--line); }
 .mast-inner, .signature, .mast nav, .profile-links, .section-head, .endnote, .current-company { display: flex; align-items: center; }
 .mast-inner, .section-head, .endnote { justify-content: space-between; gap: 18px; }
 .mast-inner { flex-direction: column; align-items: flex-start; justify-content: center; gap: 9px; padding-block: 15px 13px; }
@@ -39,7 +40,24 @@ a:focus-visible { outline: 3px solid #779aef; outline-offset: 4px; }
 }
 .mast nav { flex-wrap: wrap; gap: clamp(15px, 2.2vw, 29px); }
 .mast nav a, .text-link, .profile-links a, .endnote a { font-size: .88rem; font-weight: 600; }
-.mast nav a:hover, .text-link:hover, .endnote a:hover, .paper-box h3 a:hover, .current-company a:hover { text-decoration: underline; }
+.text-link:hover, .endnote a:hover, .paper-box h3 a:hover, .current-company a:hover { text-decoration: underline; }
+.mast nav a { position: relative; }
+.mast nav a::after {
+  content: ""; position: absolute; inset: auto 0 -4px; height: 2px;
+  background: var(--accent); border-radius: 2px; transform: scaleX(0); transform-origin: left;
+}
+.mast nav a[aria-current] { color: var(--accent); }
+.mast nav a[aria-current]::after, .mast nav a:focus-visible::after { transform: scaleX(1); }
+@media (hover: hover) {
+  .mast nav a:hover::after { transform: scaleX(1); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root { scroll-behavior: smooth; }
+  .mast nav a { transition: color 140ms ease; }
+  .mast nav a::after { transition: transform 180ms ease-out; }
+  .profile-links .email { transition: transform 140ms ease, background-color 140ms ease; }
+  .profile-links .email:active { transform: translateY(1px); }
+}
 .hero { border-radius: 20px; overflow: hidden; margin-top: 27px; background: var(--surface); box-shadow: 0 0 0 1px #dce3ed, 0 7px 24px -20px #213d68; }
 .hero-cover {
   display: grid; grid-template-columns: clamp(100px,10vw,136px) minmax(0,1fr);
