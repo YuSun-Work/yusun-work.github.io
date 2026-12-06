@@ -1,0 +1,221 @@
+.experience-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  color: #193b35;
+  font-family: inherit;
+  text-align: left;
+}
+
+.experience-table thead {
+  background: transparent;
+}
+
+.experience-table thead th {
+  padding: 0 0 12px;
+  border-bottom: 1px solid #aebdb3;
+  color: #52645a;
+  font-family: inherit;
+  font-size: .68rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: .12em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.experience-table thead th:first-child {
+  width: 19%;
+  padding-left: 22px;
+}
+
+.experience-table thead th:last-child {
+  width: 23%;
+}
+
+.experience-table tbody th,
+.experience-table td {
+  border-bottom: 1px solid #dcded3;
+  padding: 19px 16px 19px 0;
+  vertical-align: middle;
+  text-align: left;
+}
+
+.experience-table .experience-period {
+  position: relative;
+  padding-left: 22px;
+  color: #465b50;
+  font-size: .8rem;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+
+.experience-period::before,
+.experience-period::after {
+  position: absolute;
+  content: "";
+}
+
+.experience-period::before {
+  top: 0;
+  bottom: -1px;
+  left: 4px;
+  width: 1px;
+  background: #aebdb3;
+}
+
+.experience-table tbody tr:first-child .experience-period::before { top: 50%; }
+.experience-table tbody tr:last-child .experience-period::before { bottom: 50%; }
+
+.experience-period::after {
+  top: 50%;
+  left: 0;
+  width: 9px;
+  height: 9px;
+  box-sizing: border-box;
+  transform: translateY(-50%);
+  border: 1.5px solid #62796e;
+  border-radius: 50%;
+  background: #f8f7f2;
+}
+
+.experience-table tbody tr:first-child .experience-period::after {
+  border-color: #9e5036;
+  background: #9e5036;
+}
+
+.experience-until { display: block; }
+
+.experience-affiliation {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.experience-mark {
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  padding: 5px;
+  border: 1px solid #dcded3;
+  border-radius: 8px;
+  background: #fff;
+  color: #465b50;
+  font: 600 .65rem/1 Georgia, serif;
+  letter-spacing: .02em;
+}
+
+.experience-mark img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.experience-name,
+.experience-role { display: block; }
+
+.experience-name {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.experience-role {
+  margin-top: 3px;
+  color: #58675d;
+  font-size: .8rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.experience-table .experience-mentors {
+  padding-right: 0;
+  font-size: .85rem;
+  line-height: 1.6;
+}
+
+.experience-mentors a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #aab9ac;
+  text-underline-offset: .2em;
+}
+
+.experience-mentors a:hover,
+.experience-mentors a:focus-visible { color: #9e5036; }
+
+.experience-mentors a { display: table; }
+.experience-comma,
+.experience-mobile-label { display: none; }
+
+@media (max-width: 680px) {
+  .experience-table,
+  .experience-table tbody {
+    display: block;
+  }
+
+  .experience-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .experience-table tbody tr {
+    display: block;
+    position: relative;
+    padding: 18px 0 18px 24px;
+    border-bottom: 1px solid #dcded3;
+  }
+
+  .experience-table tbody tr::before {
+    position: absolute;
+    top: 0;
+    bottom: -1px;
+    left: 4px;
+    width: 1px;
+    background: #aebdb3;
+    content: "";
+  }
+
+  .experience-table tbody tr:first-child::before { top: 28px; }
+  .experience-table tbody tr:last-child::before { height: 28px; }
+
+  .experience-table tbody th,
+  .experience-table tbody td {
+    display: block;
+    padding: 0;
+    border: 0;
+  }
+
+  .experience-table .experience-period {
+    font-size: .76rem;
+    padding: 0;
+    margin-bottom: 8px;
+  }
+
+  .experience-period::before { display: none; }
+  .experience-period::after { left: -24px; }
+  .experience-until { display: inline; }
+
+  .experience-affiliation { gap: 12px; }
+  .experience-mark { flex-basis: 42px; width: 42px; height: 42px; }
+  .experience-name { font-size: .98rem; }
+
+  .experience-table .experience-mentors {
+    margin: 6px 0 0 54px;
+    font-size: .79rem;
+  }
+
+  .experience-table tbody .experience-no-mentor { display: none; }
+
+  .experience-mentors a,
+  .experience-comma,
+  .experience-mobile-label { display: inline; }
+  .experience-mobile-label { color: #58675d; margin-right: 3px; }
+}

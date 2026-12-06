@@ -1,0 +1,85 @@
+- institution: Peking University
+  initials: PKU
+  logo: /images/institutions/pku.png
+  from: Dec 2026
+  role: Academic visit
+  mentors:
+    - name: Prof. Jie Chen (陈杰)
+      url: "https://scholar.google.com/citations?user=ZAZFfwwAAAAJ&hl=en"
+
+- institution: RealityLoop
+  initials: RL
+  logo: /images/institutions/realityloop.png
+  from: Aug 2026
+  to: Present
+  role: Co-founder & CTO
+
+- institution: Shenzhen Loop Area Institute
+  initials: SLAI
+  logo: /images/institutions/slai.png
+  from: Jun 2026
+  to: Present
+  role: Intern
+  unit: Hetao Institute
+  mentors:
+    - name: Prof. Guiliang Liu
+      url: https://guiliang.me/
+
+- institution: The Hong Kong University of Science and Technology (Guangzhou)
+  initials: HKUST
+  logo: /images/institutions/hkust-gz.png
+  from: Jan 2026
+  to: Apr 2026
+  role: Research Assistant
+  location: Guangzhou, China
+  mentors:
+    - name: Prof. Jia Li
+      url: https://sites.google.com/view/lijia
+
+- institution: National University of Singapore
+  initials: NUS
+  logo: /images/institutions/nus.png
+  from: Sep 2025
+  to: Dec 2025
+  role: Intern
+  mentors:
+    - name: Prof. Yatao Bian
+      url: https://yataobian.com/
+
+- institution: The Chinese University of Hong Kong, Shenzhen
+  initials: CUHK
+  logo: /images/institutions/cuhk-sz.png
+  from: Jul 2025
+  to: Present
+  role: Research Assistant
+  location: Shenzhen, China
+  mentors:
+    - name: Prof. Jin Liu
+      url: https://sites.google.com/view/liujinlab/home
+    - name: Prof. Benyou Wang
+      url: "https://scholar.google.com/citations?user=Jk4vJU8AAAAJ&hl=en"
+
+- institution: Alibaba DAMO Academy
+  initials: DAMO
+  logo: /images/institutions/damo.png
+  from: Oct 2024
+  to: Present
+  role: Algorithm Engineering Intern
+  location: Hangzhou, China
+  mentors:
+    - name: Dr. Yu Rong
+      url: "https://scholar.google.com/citations?user=itezhEMAAAAJ&hl=en"
+    - name: Dr. Tingyang Xu
+      url: "https://scholar.google.com/citations?user=6gIs5YMAAAAJ&hl=en"
+
+- institution: Lanzhou University
+  initials: LZU
+  logo: /images/institutions/lzu.png
+  from: Jun 2022
+  to: Aug 2024
+  role: Research Intern
+  unit: School of Basic Medicine
+  location: Lanzhou, China
+  mentors:
+    - name: Prof. Qifeng Bai
+      url: "https://scholar.google.com/citations?user=7w7Vwh0AAAAJ&hl=en"

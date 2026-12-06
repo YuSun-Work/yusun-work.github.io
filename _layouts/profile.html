@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <meta name="description" content="{{ page.excerpt | escape }}">
+  <meta name="theme-color" content="#f8f7f2">
+  <link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}">
+  <link rel="preload" href="{{ '/assets/fonts/profile/instrument-serif.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/experience.css' | relative_url }}">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="frame mast-inner">
+      <a class="signature" href="{{ '/#about-me' | relative_url }}" aria-label="Yu Sun, profile"><span class="monogram" aria-hidden="true">ys</span>Yu Sun</a>
+      <nav aria-label="Primary navigation">
+        {% for item in site.data.navigation.main %}
+        <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="frame">{{ content }}</main>
+  <footer class="frame endnote"><span>Yu Sun</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+</body>
+</html>

@@ -1,0 +1,102 @@
+---
+layout: profile
+permalink: /
+title: "Yu Sun"
+excerpt: "Yu Sun, Co-founder & CTO of RealityLoop. Research on medical foundation models, clinical reasoning, and AI for biomedical discovery."
+redirect_from:
+  - /about/
+  - /about.html
+---
+
+<section id="about-me" class="hero" aria-labelledby="profile-name">
+  <div class="intro">
+    <p class="field"><span aria-hidden="true"></span> Medical AI &amp; scientific discovery</p>
+    <h1 id="profile-name">Yu <em>Sun</em></h1>
+    <p class="lead">I study medical foundation models, large language models, and intelligent agents for clinical reasoning and biomedical discovery.</p>
+    <p class="affiliation">I’m <a href="#realityloop"><strong>Co-founder &amp; CTO of RealityLoop</strong></a>, an Algorithm Engineering Intern at <strong>Alibaba DAMO Academy</strong>, and an incoming Ph.D. student in Computer Science at <strong>The Chinese University of Hong Kong, Shenzhen</strong>.</p>
+    <div class="profile-links">
+      <a class="email" href="mailto:{{ site.author.email }}"><span aria-hidden="true">✉</span> Email me</a>
+      <a href="{{ site.author.googlescholar }}">Google Scholar <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/{{ site.author.github }}">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <figure class="portrait">
+    <div class="portrait-mat"><img src="{{ '/images/yu-sun-portrait.jpg' | relative_url }}" alt="Yu Sun" width="612" height="920" fetchpriority="high"></div>
+    <figcaption><span class="pin" aria-hidden="true"></span>{{ site.author.location }}</figcaption>
+  </figure>
+</section>
+
+<section id="experience" class="chapter" aria-labelledby="visits-heading">
+  <span id="-internships"></span>
+  <h2 id="visits-heading">Experience</h2>
+  <p class="experience-intro">Internships, academic visits, and entrepreneurship.</p>
+  {% include experience.html %}
+</section>
+
+<section id="publications" class="chapter" aria-labelledby="pub-heading">
+  <span id="-publications"></span>
+  <div class="section-head"><h2 id="pub-heading">Publications</h2><a class="text-link" href="{{ site.author.googlescholar }}">Google Scholar <span aria-hidden="true">↗</span></a></div>
+
+  {% for paper in site.data.publications %}
+  <article class="paper-box">
+    <img loading="lazy" decoding="async" class="paper-figure" src="{{ '/images/paper/' | append: paper.image | relative_url }}" alt="">
+    <div>
+      <p class="paper-venue">{{ paper.venue | escape }}{% if paper.distinction %}<span> · {{ paper.distinction | escape }}</span>{% endif %}</p>
+      <h3><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h3>
+      <p class="paper-authors">{{ paper.authors | escape | replace: 'Yu Sun', '<strong>Yu Sun</strong>' }}</p>
+      {% if paper.links %}
+      <ul class="paper-links">{% for link in paper.links %}<li><a href="{{ link.url }}">{{ link.text | escape }}</a></li>{% endfor %}</ul>
+      {% endif %}
+    </div>
+  </article>
+  {% endfor %}
+</section>
+
+<section id="realityloop" class="project" aria-labelledby="company-heading">
+  <span id="-entrepreneurship" class="legacy-anchor"></span>
+  <div><p class="field">Entrepreneurship</p><h2 id="company-heading">RealityLoop</h2><p class="company-role">Co-founder &amp; CTO · Since Aug 2026</p></div>
+  <div><p>At RealityLoop, we build tools that turn what happens at the lab bench into a searchable experimental record. Researchers can trace a step back to its video clip, spoken observation, or instrument reading.</p>
+  <a class="text-link" href="https://realityloopai.com/">Visit RealityLoop <span aria-hidden="true">↗</span></a></div>
+</section>
+
+<section id="news" class="chapter" aria-labelledby="news-heading">
+  <span id="-news"></span>
+  <h2 id="news-heading">News</h2>
+  <ul class="news-list">
+    <li><time datetime="2026-04">Apr 2026</time><div>I received the following awards: 2025 Alibaba and Ant Group Annual Outstanding Papers, DAMO Academy 2025 Outstanding Papers, and DAMO Academy 2025 Outstanding Academic Collaboration Interns.</div></li>
+    <li><time datetime="2025-11">Nov 2025</time><div><strong>ReasonMed</strong> received the SAC Highlights Award (35/3230)</div></li>
+    <li><time datetime="2025-09">Sep 2025</time><div><strong>ReasonMed</strong> has been <strong>accepted to EMNLP 2025</strong>! See you in Suzhou!</div></li>
+    <li><time datetime="2025-06">Jun 2025</time><div><strong>ReasonMed</strong> was ranked as the <a href="https://huggingface.co/papers/2506.09513"><strong>#1 Paper of the Day</strong></a> on Hugging Face, and was <strong>featured by Hugging Face CEO</strong> as well as the <strong>Hugging Face community</strong> on <a href="https://x.com/ClementDelangue/status/1933603847890776336"><strong>social media</strong></a>. Both <strong>Lingshu</strong> and <strong>ReasonMed</strong> were also among the <strong>Top 5 papers of the week</strong>.</div></li>
+    <li><time datetime="2025-06">Jun 2025</time><div><strong>Lingshu</strong> was ranked as the <a href="https://huggingface.co/papers/2506.07044"><strong>#2 Paper of the Day</strong></a> on Hugging Face.</div></li>
+  </ul>
+</section>
+
+<section id="record" class="chapter" aria-labelledby="record-heading">
+  <h2 id="record-heading">Academic <em>record</em></h2>
+  <div class="record-grid">
+    <div>
+      <h3 id="-educations">Education</h3>
+      <dl class="education"><dt>Sep 2026 – Jun 2030</dt><dd>Ph.D. in Computer Science <small>The Chinese University of Hong Kong, Shenzhen</small></dd>
+      <dt>Sep 2021 – Jun 2025</dt><dd>B.S. in Computer Science <small>Lanzhou University</small></dd></dl>
+      <h3 id="-academic-services">Academic service</h3>
+      <dl class="brief-list"><dt>2026</dt><dd>ICLR</dd><dt>2025</dt><dd>NeurIPS</dd></dl>
+    </div>
+    <div><h3 id="-honors-and-awards">Honors &amp; awards</h3>
+      <dl class="brief-list">
+        <dt>2026</dt><dd>2025 Alibaba &amp; Ant Group Annual Outstanding Papers</dd>
+        <dt>2026</dt><dd>DAMO Academy 2025 Outstanding Papers</dd>
+        <dt>2026</dt><dd>DAMO Academy 2025 Outstanding Academic Collaboration Interns</dd>
+        <dt>2025</dt><dd>EMNLP SAC Highlights Award (Top 1%)</dd>
+        <dt>2025</dt><dd>Outstanding Graduation Thesis Award</dd>
+        <dt>2023</dt><dd>Innovation, Entrepreneurship, and Academic Competition Scholarship</dd>
+        <dt>2023</dt><dd>ASC Student Supercomputer Challenge, First Prize</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+{% comment %}
+Additional entrepreneurship experience
+- *2025 - present*, **Chief Operating Officer (COO)**,  [Guangzhou Aoyi Zhixia Technology Co., Ltd.](https://www.fytri.cn/incu/ittb)
+  Participated in the development and commercialization of **on-premise LLM and agent solutions** for enterprise applications, with experience in privacy-sensitive deployment, workflow integration, and manufacturing collaboration.
+{% endcomment %}

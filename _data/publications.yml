@@ -1,0 +1,41 @@
+- title: "ACTOR: Agentic CT Reasoning with Radiologist-Aligned Actions"
+  url: https://openreview.net/pdf?id=e3xnoVCe7q
+  image: ACTOR.jpg
+  venue: EMNLP 2026
+  distinction: Main conference · Oral
+  authors: Xingyu Qian, Yu Sun, Songyou Li, Zongzhao Li, Jiacheng Cen, Wenqian Wu, Tingyang Xu, Yu Rong, Deli Zhao, Wenbing Huang
+
+- title: "ReasonMed: A 370K Multi-Agent Generated Dataset for Advancing Medical Reasoning"
+  url: https://arxiv.org/abs/2506.09513
+  image: reasonmed.png
+  venue: EMNLP 2025
+  distinction: SAC Highlight Award · 35/3230
+  authors: Yu Sun, Xingyu Qian, Weiwen Xu, Hao Zhang, Chenghao Xiao, Long Li, Deli Zhao, Wenbing Huang, Tingyang Xu, Qifeng Bai, Yu Rong
+  links:
+    - text: "#1 Paper of the Day on Hugging Face"
+      url: https://huggingface.co/papers/2506.09513
+    - text: Featured by the Hugging Face CEO
+      url: https://x.com/ClementDelangue/status/1933603847890776336
+
+- title: "Lingshu: A Generalist Foundation Model for Unified Multimodal Medical Understanding and Reasoning"
+  url: https://arxiv.org/abs/2506.07044
+  image: lingshu.png
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  authors: Weiwen Xu, Hou Pong Chan, Long Li, Mahani Aljunied, Ruifeng Yuan, Jianyu Wang, Chenghao Xiao, Guizhen Chen, Chaoqun Liu, Zhaodonghui Li, Yu Sun, Junao Shen, Chaojun Wang, Jie Tan, Deli Zhao, Tingyang Xu, Hao Zhang, Yu Rong
+  links:
+    - text: "#2 Paper of the Day on Hugging Face"
+      url: https://huggingface.co/papers/2506.07044
+
+- title: "Graph Neural Networks for Drug Discovery: Protocols and Applications"
+  url: https://shop.elsevier.com/books/revolutionizing-drug-development/chen/978-0-443-34059-8
+  image: drug_discovery.png
+  venue: Elsevier · Book chapter
+  distinction: Revolutionizing Drug Development, 2026
+  authors: Yu Sun, Xiyue Zhao, …, Yonghui Lv, Qifeng Bai
+
+- title: Deep Spatio-Temporal Fuzzy Model for NDVI Forecasting
+  url: https://ieeexplore.ieee.org/document/10549851
+  image: ndvi.png
+  venue: IEEE Transactions on Fuzzy Systems · 2025
+  distinction: Q1 · Student second author
+  authors: Zhao Su, Jun Shen, Yu Sun, Rizhen Hu, Qingguo Zhou, Binbin Yong

@@ -6,6 +6,8 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
+url                      : "https://yusun-work.github.io"
+baseurl                  : ""
 title                    : "Yu Sun"
 description              : "Yu Sun's Homepage"
 repository               : "YuSun-Work/yusun-work.github.io"
@@ -23,7 +25,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Yu Sun"
   avatar           : "images/self-1-1.png"
-  bio              : "Alibaba DAMO Academy & CUHK & SLAI & YuKe"
+  bio              : "Co-founder & CTO of RealityLoop · Alibaba DAMO Academy · CUHK-Shenzhen · SLAI"
   location         : "Shenzhen, China"
   employer         :
   pubmed           : 

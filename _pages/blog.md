@@ -1,12 +1,13 @@
 ---
-layout: archive
+layout: profile
 permalink: /blog/
 title: "Blog"
+excerpt: "Yu Sun’s research notes on medical AI, foundation models, and intelligent agents."
 author_profile: true
 ---
 
 <style>
-  .blog-wrap { max-width: 880px; margin: 0 auto; }
+  .blog-wrap { max-width: 880px; margin: 2rem auto; }
 
   /* ===== Hero ===== */
   .blog-hero {
