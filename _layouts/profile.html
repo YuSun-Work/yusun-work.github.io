@@ -11,6 +11,9 @@
   {% assign style_version = site.time | date: "%s" %}
   <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}?v={{ style_version }}">
   <link rel="stylesheet" href="{{ '/assets/css/experience.css' | relative_url }}?v={{ style_version }}">
+  {% if page.url == '/' %}
+  <link rel="stylesheet" href="{{ '/assets/css/publication-preview.css' | relative_url }}?v={{ style_version }}">
+  {% endif %}
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -27,7 +30,16 @@
     </div>
   </header>
   <main id="main" class="frame">{{ content }}</main>
-  <footer class="frame endnote"><span>Yu Sun <small>· {{ site.author.location }}</small></span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+  <footer class="frame endnote">
+    <span>Yu Sun <small>· {{ site.author.location }}</small></span>
+    <div class="footer-actions">
+      <label class="motion-option" hidden><input type="checkbox"> Animate section links</label>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+  {% if page.url == '/' %}
+  <script src="{{ '/assets/js/publication-preview.js' | relative_url }}?v={{ style_version }}" defer></script>
+  {% endif %}
   <script src="{{ '/assets/js/profile-nav.js' | relative_url }}?v={{ style_version }}" defer></script>
 </body>
 </html>

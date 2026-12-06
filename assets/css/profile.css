@@ -38,7 +38,7 @@ a:focus-visible { outline: 3px solid #779aef; outline-offset: 4px; }
   width: 20px; height: 20px; border-radius: 50%; display: block;
   background: linear-gradient(139deg, #5985ed 0 44%, #fff 45% 53%, #244eb2 54%);
 }
-.mast nav { flex-wrap: wrap; gap: clamp(15px, 2.2vw, 29px); }
+.mast nav { position: relative; flex-wrap: wrap; gap: clamp(15px, 2.2vw, 29px); }
 .mast nav a, .text-link, .profile-links a, .endnote a { font-size: .88rem; font-weight: 600; }
 .text-link:hover, .endnote a:hover, .paper-box h3 a:hover, .current-company a:hover { text-decoration: underline; }
 .mast nav a { position: relative; }
@@ -47,17 +47,24 @@ a:focus-visible { outline: 3px solid #779aef; outline-offset: 4px; }
   background: var(--accent); border-radius: 2px; transform: scaleX(0); transform-origin: left;
 }
 .mast nav a[aria-current] { color: var(--accent); }
-.mast nav a[aria-current]::after, .mast nav a:focus-visible::after { transform: scaleX(1); }
+.mast nav a:focus-visible::after { transform: scaleX(1); }
+.mast nav::after {
+  content: ""; position: absolute; top: 0; left: 0; pointer-events: none;
+  height: 2px; width: var(--marker-width, 0px); background: var(--accent); border-radius: 2px;
+  transform: translate(var(--marker-x, 0px), var(--marker-y, 0px));
+}
 @media (hover: hover) {
   .mast nav a:hover::after { transform: scaleX(1); }
 }
 @media (prefers-reduced-motion: no-preference) {
   :root { scroll-behavior: smooth; }
+  .mast nav::after { transition: transform 240ms ease, width 200ms ease; }
   .mast nav a { transition: color 140ms ease; }
   .mast nav a::after { transition: transform 180ms ease-out; }
   .profile-links .email { transition: transform 140ms ease, background-color 140ms ease; }
   .profile-links .email:active { transform: translateY(1px); }
 }
+:root.scrolling-to-section { scroll-behavior: auto; }
 .hero { border-radius: 20px; overflow: hidden; margin-top: 27px; background: var(--surface); box-shadow: 0 0 0 1px #dce3ed, 0 7px 24px -20px #213d68; }
 .hero-cover {
   position: relative; isolation: isolate; display: flex; align-items: center; min-height: 335px;
@@ -128,6 +135,9 @@ h2 { font-size: clamp(1.65rem,2.7vw,2.2rem); font-weight: 675; letter-spacing: -
 .brief-list { display: grid; grid-template-columns: max-content 1fr; gap: 10px 17px; font-size: .95rem; }
 .endnote { margin-top: 45px; padding: 20px 0 35px; border-top: 1px solid var(--line); }
 .endnote > span { font-weight: 700; }
+.footer-actions { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 8px 18px; }
+.motion-option { font-size: .82rem; cursor: pointer; }
+.motion-option input { accent-color: var(--accent); vertical-align: middle; }
 .endnote small { font-size: .82rem; color: var(--muted); font-weight: 450; }
 @media (max-width: 800px) {
   .frame { width: calc(100% - 40px); }

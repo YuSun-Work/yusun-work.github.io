@@ -66,7 +66,11 @@ redirect_from:
 
   {% for paper in site.data.publications %}
   <article class="paper-box">
-    <img loading="lazy" decoding="async" class="paper-figure" src="{{ '/images/paper/' | append: paper.image | relative_url }}" alt="">
+    {% assign figure_url = '/images/paper/' | append: paper.image | relative_url %}
+    <a class="paper-preview-link" href="{{ figure_url }}" aria-label="Enlarge the figure for {{ paper.title | escape }}">
+      <img loading="lazy" decoding="async" class="paper-figure" src="{{ figure_url }}" alt="">
+      <span class="paper-expand" aria-hidden="true">⤢</span>
+    </a>
     <div>
       <p class="paper-venue">{{ paper.venue | escape }}{% if paper.distinction %}<span> · {{ paper.distinction | escape }}</span>{% endif %}</p>
       <h3><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h3>
@@ -77,6 +81,18 @@ redirect_from:
     </div>
   </article>
   {% endfor %}
+  <dialog id="paper-preview" aria-labelledby="paper-preview-title">
+    <header class="paper-preview-header">
+      <h3 id="paper-preview-title"></h3>
+      <form method="dialog"><button type="submit" autofocus>Close</button></form>
+    </header>
+    <div class="paper-preview-stage" role="region" aria-label="Publication figure" tabindex="0">
+      <img alt="">
+    </div>
+    <div class="paper-preview-tools">
+      <button type="button" class="paper-preview-size" aria-pressed="false">Actual size</button>
+    </div>
+  </dialog>
 </section>
 
 <section id="experience" class="chapter" aria-labelledby="visits-heading">
